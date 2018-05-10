@@ -16,4 +16,4 @@ https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplicatio
                                                     Speech to text
 Step1:
 Created a textview for heading, image button to speak and another textview to display the converted text
-
+https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplication/app/src/main/res/layout/activity_main.xml
