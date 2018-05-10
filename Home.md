@@ -1,5 +1,5 @@
                                             LAB ASSIGNMENT-3
-                                                     Text to speech
+                                              Text to speech
 Step1:
 Created a line to type text using edit text and a button to convert that text to speech
 https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplicationLastOne/app/src/main/res/layout/activity_main.xml
@@ -13,7 +13,7 @@ Using button onclick listener, wrote some code to convert text to speech when a 
 https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplicationLastOne/app/src/main/java/com/example/amulya/myapplicationlastone/MainActivity.java
 ![](https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/destination/Screenshot%20(100).png)
 
-                                                    Speech to text
+                                                   Speech to text
 Step1:
 Created a textview for heading, image button to speak and another textview to display the converted text
 https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplication/app/src/main/res/layout/activity_main.xml
