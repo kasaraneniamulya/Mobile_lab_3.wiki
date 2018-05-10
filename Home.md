@@ -12,3 +12,8 @@ Step3:
 Using button onclick listener, wrote some code to convert text to speech when a button is clicked
 https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplicationLastOne/app/src/main/java/com/example/amulya/myapplicationlastone/MainActivity.java
 ![](https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/destination/Screenshot%20(100).png)
+
+                                                    Speech to text
+Step1:
+Created a textview for heading, image button to speak and another textview to display the converted text
+
