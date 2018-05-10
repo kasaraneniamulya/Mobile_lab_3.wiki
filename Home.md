@@ -2,3 +2,4 @@
                                                      Text to speech
 Step1:
 Created a line to type text using edit text and a button to convert that text to speech
+https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplicationLastOne/app/src/main/res/layout/activity_main.xml
