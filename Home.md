@@ -1,4 +1,4 @@
-                                                  LAB ASSIGNMENT-3
+                                            LAB ASSIGNMENT-3
                                                      Text to speech
 Step1:
 Created a line to type text using edit text and a button to convert that text to speech
@@ -22,3 +22,4 @@ Step2:
 Wrote some code to convert speech to text using intent
 https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/source/MyApplication/app/src/main/java/com/example/amulya/myapplicationo/MainActivity.java
 ![](https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/destination/2.jpeg)
+![](https://github.com/kasaraneniamulya/Mobile_lab_3/blob/master/destination/couch.jpeg)      
